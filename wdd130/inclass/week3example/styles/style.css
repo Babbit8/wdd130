@@ -1,0 +1,11 @@
+img {
+   width: 240px;
+   margin: 0px;
+   padding: 0px;
+   border: 0px;
+}
+article {
+    width: 500px;
+    text-align: center;
+    margin: 0px auto;
+}
