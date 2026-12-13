@@ -67,7 +67,7 @@ main {
     grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: 20px;
-    background-image: url("../images/background.png");
+    background-image: url("../images/background.webp");
     background-size: cover;
     background-position: center;
     min-height: 280px;
