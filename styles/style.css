@@ -203,6 +203,30 @@ footer {
     }
 }
 
+.report-content {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    color: black;
+}
+
+.report-content h2 {
+    color: #7a3127;
+    border-bottom: 2px solid #d18a3d;
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+
+.report-content p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.report-content a {
+    color: #7a3127;
+}
+
 /* (This is my explanation on my site plan)
 The header will contain my logo and navigation links, I'm thinking the main section will have an introduction on the left and an image on the right. The footer will contain navigation links and copyright information.
 Home will have my introduction to the portfolio.
